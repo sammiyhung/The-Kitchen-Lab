@@ -1,0 +1,6 @@
+{
+  "name": "THE KITCHEN LAB",
+  "description": "Where Nigerian Flavours Come Alive — Contemporary Nigerian culinary studio crafting authentic South-South and South-East soups, rice bowls, celebration cakes, small chops, barbecue, parfaits, food trays, and event catering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
